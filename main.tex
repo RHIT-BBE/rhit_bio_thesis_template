@@ -1,0 +1,47 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% RHIT Biology Thesis Proposal Template
+%
+% START HERE
+% Students will normally edit only:
+%   thesis_info.tex
+%   user_preamble.tex          (only if you need extra packages or commands)
+%   references.bib
+%   content/abstract.tex
+%   content/frontmatter_lists.tex
+%   content/*.tex              (proposal sections and appendices)
+%   figures/                   (your figures and other graphics)
+%
+% Files in template/ control formatting and normally should not be edited.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{template/rhitbio}
+
+% Student-editable project information and compile settings.
+\input{thesis_info}
+
+% Optional student packages and custom commands belong here.
+\input{user_preamble}
+
+% Apply the compile selection from thesis_info.tex.
+\applycompilemode
+
+\begin{document}
+
+\include{template/frontmatter}
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\include{content/introduction}
+\include{content/materials_methods}
+\include{content/results}
+\include{content/discussion}
+
+% To add another major proposal section in its own file, add another \include
+% line here. Example:
+% \include{content/preliminary_results}
+
+\include{template/bibliography}
+\include{content/appendices}
+
+\end{document}
